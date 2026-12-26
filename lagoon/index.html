@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lagoon: websites people stop for</title>
+<meta name="description" content="Lagoon designs and builds moving websites for small brands, at a fixed price. Stand still and the flamingos land.">
+<meta property="og:title" content="Lagoon: websites people stop for"><meta name="theme-color" content="#FFB766">
+<link rel="stylesheet" href="fonts-f.css"><link rel="stylesheet" href="site.css"></head>
+<body><a class="skip" href="#start">Skip to the project form</a><canvas id="sea" aria-hidden="true"></canvas>
+<header class="pad"><nav aria-label="Main"><a href="#prices">Prices</a><a href="#start">Start a project</a><button type="button" id="pause" aria-pressed="false">Pause movement</button></nav></header>
+<main>
+<section class="s1 pad" data-f="0"><h1 class="vh">Lagoon</h1>
+  <div class="plate"><div><p class="big">We make websites people stop for.</p><p id="hint">Stand still and more flamingos land. Scroll and they take off.</p></div>
+  <div class="acts"><a class="btn" href="#start">Get a fixed price</a><button class="txt" type="button" id="call">Call them in</button></div></div></section>
+<section class="s2 pad" data-f=".3"><div class="pin"><h2>You stopped. That’s what we sell.</h2><p class="lede">Lagoon designs and builds moving websites for small brands that would rather be remembered than loud.</p></div></section>
+<section class="s3 pad" data-f=".5"><div class="card"><h2>Make it yours</h2><p>The scene behind this page is live. Change it the way we’d change it for you.</p>
+  <fieldset class="ctl"><legend>Your brand colour</legend><div class="sw" id="cols">
+    <label><input type="radio" name="col" value="pink" checked><span style="--c:#FF6F91">Pink</span></label><label><input type="radio" name="col" value="white"><span style="--c:#FFF3EE">White</span></label><label><input type="radio" name="col" value="red"><span style="--c:#F2432C">Scarlet</span></label><label><input type="radio" name="col" value="blue"><span style="--c:#4FA8F0">Blue</span></label></div></fieldset>
+  <fieldset class="ctl"><legend>How they fly</legend><div class="sw" id="form"><label><input type="radio" name="fm" value="loose" checked><span>Loose</span></label><label><input type="radio" name="fm" value="vee"><span>In a V</span></label><label><input type="radio" name="fm" value="line"><span>In a line</span></label></div></fieldset>
+  <label class="ctl">Size of the flock<input type="range" id="num" min="1" max="18" value="9"></label></div></section>
+<section class="s4 pad" id="prices" data-f=".68"><div class="card wide"><h2>Three ways to work with us</h2><dl>
+  <div><dt>A whole website</dt><dd>Designed, written with you and built around one strong idea.</dd><dd class="p">From £6,500<span>About six weeks</span></dd></div>
+  <div><dt>One moving scene</dt><dd>A live 3D scene for your product, dropped into the site you already have.</dd><dd class="p">From £2,800<span>About three weeks</span></dd></div>
+  <div><dt>A site rescue</dt><dd>For a site that’s slow, hard to read or awkward on a phone.</dd><dd class="p">From £1,200<span>About a week</span></dd></div></dl>
+  <a class="btn" href="#start">Get a fixed price</a></div></section>
+<section class="s5 pad" data-f=".84"><div class="card"><h2>Before you ask</h2>
+  <details open><summary>Will it slow my site down?</summary><p>Your words load first, then the scene. It stops drawing when nobody’s looking at the page.</p></details>
+  <details><summary>What if movement bothers people?</summary><p>If their device asks for less motion, everything stands still and nothing goes missing. There’s a pause button too. Try the one at the top of this page.</p></details>
+  <details><summary>What do you need from us?</summary><p>One person who can decide, about two hours a week, and any photos or logos you already have.</p></details>
+  <details><summary>What if we don’t like it?</summary><p>You see rough versions in the first week. If none of them feel right, we stop there.</p></details></div></section>
+<section class="s6 pad" id="start" data-f="1"><div class="land"><h2 id="endline">They came with you</h2><p class="lede">Tell us what you need. You’ll get a short brief to copy and share.</p></div><div><form novalidate class="brief">
+  <fieldset><legend>What do you need?</legend>
+    <label class="opt"><input type="radio" id="need-site" name="need" value="A whole website, from £6,500" checked><span>A whole website</span></label>
+    <label class="opt"><input type="radio" id="need-scene" name="need" value="One moving scene, from £2,800"><span>One moving scene</span></label>
+    <label class="opt"><input type="radio" id="need-rescue" name="need" value="A site rescue, from £1,200"><span>A site rescue</span></label>
+  </fieldset>
+  <label class="fld"><span>When do you need it?</span><select id="when" name="when"><option>I'm flexible</option><option>In the next month</option><option>In two or three months</option></select></label>
+  <label class="fld"><span>What's it for? <small>(optional)</small></span><textarea id="about" name="about" rows="3"></textarea></label>
+  <label class="fld"><span>Your email</span><input type="email" id="email" name="email" autocomplete="email" aria-describedby="e1"></label>
+  <p id="e1" data-err hidden role="alert">Add an email address so we can reply, like name@example.com.</p>
+  <button class="btn" type="submit">Write my brief</button>
+</form>
+<div class="briefout" hidden tabindex="-1" role="status">
+  <h3>Here's your brief</h3><pre></pre>
+  <p>This is a sample site, so nothing was sent.</p>
+  <button class="btn" type="button" data-copy>Copy the brief</button> <button class="txt" type="button" data-back>Change it</button>
+</div>
+</div></section>
+</main>
+<footer class="pad"><p>Lagoon is an invented studio. The prices, terms and timings are samples to replace. The flamingos, sky and water are drawn in code for this page.</p></footer>
+<script src="lib/gsap.min.js"></script><script src="lib/ScrollTrigger.min.js"></script><script src="lib/lenis.min.js"></script><script type="module" src="site.js"></script></body></html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Splodge squishies</title>
+<meta name="description" content="A bright, bouncy online shop for children's squishy toys, aimed at children and their parents. Visitors squash a 3D capybara, cow, axolotl or frog, dunk it in a bucket of colour and the page floods with that colour. Every toy has a safety passport, and there is a guide to spotting unsafe squishies. Also: sensory toys, fidget toys, party bags, toy shop design, basket.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wdth,wght@75..125,300..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#shop">Skip to the toys</a>
+<canvas id="paint" aria-hidden="true"></canvas>
+<div id="load"><p>Splodge</p></div>
+
+<header class="nav"><a class="logo" href="#top">Splodge</a>
+<nav aria-label="Main"><a href="#shop">Toys</a><a href="#safe">Safety</a><a href="#moods">Feelings</a><a href="#contact">Ask us</a></nav>
+<button type="button" id="bag" aria-label="Basket, 0 toys">Basket <span id="bag-n">0</span></button><p id="bag-live" class="sr" aria-live="polite"></p></header>
+
+<main>
+<section class="hero" id="top" data-bg="a">
+  <h1 class="jelly">Squishy toys with nothing to hide</h1>
+  <canvas id="toys" aria-hidden="true"></canvas>
+  <div id="grab" aria-hidden="true"></div>
+  <div class="lead"><p>Soft, daft and safety-checked. Every squishy has its own passport, so grown-ups can see what’s inside first.</p><a class="btn" href="#shop">Shop the squishies</a></div>
+  <div class="bench" role="group" aria-label="Play with a squishy">
+    <p id="hint" aria-live="polite">Poke it, or pull it down into the bucket</p>
+    <div class="cans" id="cans" role="group" aria-label="Pick a colour"></div>
+    <div class="row"><button type="button" class="btn" id="squash">Squash it</button><button type="button" class="btn thin" id="dunk">Dunk it</button><button type="button" class="btn thin" id="next">Next friend</button></div>
+  </div>
+</section>
+
+<div class="wave" aria-hidden="true"><svg viewBox="0 0 1440 220" preserveAspectRatio="none"><path id="wv" fill="none"/><text><textPath href="#wv" id="wt"></textPath></text></svg></div>
+
+<section class="shop" id="shop" data-bg="cream">
+  <h2 class="jelly">Pick a friend</h2>
+  <div class="filters" id="filters" role="group" aria-label="Filter the toys"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="safe" id="safe" data-bg="b"><div class="hold">
+  <div class="safe-c"><div class="safe-top"><h2 class="jelly">The squeeze test</h2>
+  <p class="big"><b>321,854 squishy toys</b> were stopped at the port of Felixstowe between April and November 2026. Some had chemicals in them that no toy should have. (<a href="https://www.itv.com/news/anglia/2026-12-22/christmas-warning-for-parents-as-unsafe-squishies-toys-seized">Suffolk Trading Standards, on ITV News</a>)</p>
+  <p class="big">So here’s how to check any squishy, ours or not.</p></div>
+  <ol id="checks"></ol></div>
+  <p id="flat" aria-hidden="true"></p>
+</div></section>
+
+<section class="never" id="rules" data-bg="cream">
+  <h2 class="jelly">Four things a squishy hates</h2>
+  <ul class="rules" id="hates"></ul>
+  <p>Advice from <a href="https://www.which.co.uk/news/article/viral-trends-you-should-never-try-with-a-squishy-toy-ay5DO0a1EOBJ">Which?</a>. For a burn, hold it under cool running water for at least 20 minutes and call NHS 111, or 999 if it’s serious.</p>
+</section>
+
+<section class="moods" id="moods" data-bg="c">
+  <div class="mood-c"><h2 class="jelly">How are you feeling?</h2>
+  <div class="feel" id="feel" role="group" aria-label="Pick a feeling"></div>
+  <div class="mood" aria-live="polite"><h3 id="m-title"></h3><p class="big" id="m-text"></p></div>
+  <button type="button" class="btn" id="m-add"></button>
+  <p>They’re toys, not treatment. If a big feeling won’t shift, tell a grown-up you trust.</p></div>
+  <p id="breath" aria-hidden="true"></p>
+</section>
+
+<section class="say" id="reviews" data-bg="cream">
+  <h2 class="jelly">Squashed and approved</h2>
+  <div class="quotes" id="quotes" tabindex="0" aria-label="Reviews, scroll sideways"></div>
+  <p>Sample reviews, to be replaced with real ones.</p>
+</section>
+
+<section class="contact" id="contact" data-bg="b">
+  <div><h2 class="jelly">Ask us anything</h2><p class="big" id="mine">Worried about a squishy you already have at home? Tell us what’s on the label and we’ll help you check it.</p></div>
+  <form id="enquiry">
+    <p><b>Grown-ups, this bit’s for you.</b></p>
+    <label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required>
+    <label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required>
+    <label for="f-subject">What’s it about?</label><input id="f-subject" name="subject">
+    <label for="f-message">Message</label><textarea id="f-message" name="message" rows="4" required></textarea>
+    <button class="btn" type="submit">Send message</button><p id="enquiry-msg" role="status" hidden></p>
+  </form>
+</section>
+</main>
+<footer><p>Squishy toys for ages 3 and up. Not for children under 36 months, because of small parts.</p><p>Design study for a made-up shop. The toys, prices, reviews and safety details are examples, and nothing is for sale.</p><p>Toys modelled in 3D for this page. Room light by Poly Haven.</p></footer>
+<script type="module" src="main.js"></script>
+</body></html>
