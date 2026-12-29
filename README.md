@@ -25,6 +25,5 @@ The brands, shops and campaigns are concepts. Prices, orders and forms are sampl
 - Stop Whaling: 3D model "Blue Whale, Textured" by Bohdan Lvov, CC BY 4.0
 - Leave the Sun behind: planet maps by Solar System Scope, CC BY 4.0
 - Blender work: citrus photos from Pexels. Luna is a 3D study of a character design by Paul Caggegi for CG Cookie
-- E-learning modules: avatars from Personas by Draftbit, CC BY 4.0
 - House of Feline: cat photos from Unsplash, edited
 - Animation: GSAP, Lenis and three.js, under their own licences
